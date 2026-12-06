@@ -1,0 +1,46 @@
+assessment_id,course_id,title,category,weight_pct,max_score,due_date,snapshot_status
+MATH1101-A1,MATH1101,Assignment 1,Assignment,5,100.0,,Graded
+MATH1101-Q1,MATH1101,Quiz 1,Quiz,10,100.0,,Graded
+MATH1101-A2,MATH1101,Assignment 2,Assignment,5,100.0,2026-11-05,Graded
+MATH1101-A3,MATH1101,Assignment 3,Assignment,5,100.0,2026-11-12,Pending
+MATH1101-Q2,MATH1101,Quiz 2,Quiz,10,100.0,2026-11-19,Pending
+MATH1101-Q3,MATH1101,Quiz 3,Quiz,10,100.0,2026-11-26,Pending
+MATH1101-MID,MATH1101,Midterm,Exam,20,100.0,,Graded
+MATH1101-PROJ,MATH1101,Final Project,Project,30,100.0,,Pending
+MATH1101-PART,MATH1101,Participation,Participation,5,100.0,,Graded
+MATH1120-A1,MATH1120,Assignment 1,Assignment,5,100.0,,Graded
+MATH1120-Q1,MATH1120,Quiz 1,Quiz,10,100.0,,Graded
+MATH1120-A2,MATH1120,Assignment 2,Assignment,5,100.0,2026-11-05,Graded
+MATH1120-A3,MATH1120,Assignment 3,Assignment,5,100.0,2026-11-12,Pending
+MATH1120-Q2,MATH1120,Quiz 2,Quiz,10,100.0,2026-11-19,Pending
+MATH1120-Q3,MATH1120,Quiz 3,Quiz,10,100.0,2026-11-26,Pending
+MATH1120-MID,MATH1120,Midterm,Exam,20,100.0,,Graded
+MATH1120-PROJ,MATH1120,Final Project,Project,30,100.0,,Pending
+MATH1120-PART,MATH1120,Participation,Participation,5,100.0,,Graded
+MATH1130-A1,MATH1130,Assignment 1,Assignment,5,100.0,,Graded
+MATH1130-Q1,MATH1130,Quiz 1,Quiz,10,100.0,,Graded
+MATH1130-A2,MATH1130,Assignment 2,Assignment,5,100.0,2026-11-05,Graded
+MATH1130-A3,MATH1130,Assignment 3,Assignment,5,100.0,2026-11-12,Pending
+MATH1130-Q2,MATH1130,Quiz 2,Quiz,10,100.0,2026-11-19,Pending
+MATH1130-Q3,MATH1130,Quiz 3,Quiz,10,100.0,2026-11-26,Pending
+MATH1130-MID,MATH1130,Midterm,Exam,20,100.0,,Graded
+MATH1130-PROJ,MATH1130,Final Project,Project,30,100.0,,Pending
+MATH1130-PART,MATH1130,Participation,Participation,5,100.0,,Graded
+MATH1140-A1,MATH1140,Assignment 1,Assignment,5,100.0,,Graded
+MATH1140-Q1,MATH1140,Quiz 1,Quiz,10,100.0,,Graded
+MATH1140-A2,MATH1140,Assignment 2,Assignment,5,100.0,2026-11-05,Graded
+MATH1140-A3,MATH1140,Assignment 3,Assignment,5,100.0,2026-11-12,Pending
+MATH1140-Q2,MATH1140,Quiz 2,Quiz,10,100.0,2026-11-19,Pending
+MATH1140-Q3,MATH1140,Quiz 3,Quiz,10,100.0,2026-11-26,Pending
+MATH1140-MID,MATH1140,Midterm,Exam,20,100.0,,Graded
+MATH1140-PROJ,MATH1140,Final Project,Project,30,100.0,,Pending
+MATH1140-PART,MATH1140,Participation,Participation,5,100.0,,Graded
+MATH1150-A1,MATH1150,Assignment 1,Assignment,5,100.0,,Graded
+MATH1150-Q1,MATH1150,Quiz 1,Quiz,10,100.0,,Graded
+MATH1150-A2,MATH1150,Assignment 2,Assignment,5,100.0,2026-11-05,Graded
+MATH1150-A3,MATH1150,Assignment 3,Assignment,5,100.0,2026-11-12,Pending
+MATH1150-Q2,MATH1150,Quiz 2,Quiz,10,100.0,2026-11-19,Pending
+MATH1150-Q3,MATH1150,Quiz 3,Quiz,10,100.0,2026-11-26,Pending
+MATH1150-MID,MATH1150,Midterm,Exam,20,100.0,,Graded
+MATH1150-PROJ,MATH1150,Final Project,Project,30,100.0,,Pending
+MATH1150-PART,MATH1150,Participation,Participation,5,100.0,,Graded

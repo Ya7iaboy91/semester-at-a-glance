@@ -1,0 +1,301 @@
+student_id,program,admission_score_pct
+S0001,Computer Science,92.3
+S0002,Statistics,81.0
+S0003,Computer Science,80.0
+S0004,Computer Science,78.2
+S0005,Statistics,73.4
+S0006,Data Science,95.3
+S0007,Computer Science,83.7
+S0008,Applied Mathematics,78.8
+S0009,Applied Mathematics,77.8
+S0010,Data Science,91.0
+S0011,Statistics,88.8
+S0012,Data Science,80.9
+S0013,Computer Science,80.4
+S0014,Applied Mathematics,84.4
+S0015,Data Science,79.3
+S0016,Statistics,89.5
+S0017,Data Science,92.6
+S0018,Data Science,89.2
+S0019,Computer Science,80.4
+S0020,Applied Mathematics,80.9
+S0021,Computer Science,87.1
+S0022,Data Science,86.2
+S0023,Applied Mathematics,91.0
+S0024,Statistics,84.4
+S0025,Data Science,83.5
+S0026,Data Science,90.3
+S0027,Data Science,84.7
+S0028,Data Science,93.7
+S0029,Applied Mathematics,82.5
+S0030,Computer Science,89.2
+S0031,Computer Science,83.5
+S0032,Computer Science,82.0
+S0033,Computer Science,82.7
+S0034,Data Science,87.1
+S0035,Data Science,81.4
+S0036,Applied Mathematics,81.6
+S0037,Data Science,89.1
+S0038,Statistics,78.9
+S0039,Statistics,89.8
+S0040,Computer Science,87.8
+S0041,Computer Science,91.8
+S0042,Data Science,85.5
+S0043,Computer Science,78.9
+S0044,Data Science,85.9
+S0045,Computer Science,93.8
+S0046,Data Science,84.2
+S0047,Computer Science,92.2
+S0048,Computer Science,79.7
+S0049,Applied Mathematics,77.9
+S0050,Applied Mathematics,79.8
+S0051,Computer Science,88.7
+S0052,Data Science,79.1
+S0053,Data Science,83.3
+S0054,Data Science,77.7
+S0055,Data Science,87.2
+S0056,Data Science,85.8
+S0057,Applied Mathematics,74.2
+S0058,Computer Science,84.6
+S0059,Data Science,93.0
+S0060,Applied Mathematics,81.8
+S0061,Statistics,85.8
+S0062,Computer Science,81.9
+S0063,Computer Science,75.0
+S0064,Data Science,78.4
+S0065,Statistics,87.7
+S0066,Data Science,81.7
+S0067,Statistics,76.8
+S0068,Data Science,70.0
+S0069,Applied Mathematics,80.5
+S0070,Computer Science,70.2
+S0071,Data Science,76.7
+S0072,Applied Mathematics,89.0
+S0073,Data Science,81.7
+S0074,Data Science,88.9
+S0075,Computer Science,88.1
+S0076,Data Science,85.0
+S0077,Statistics,84.2
+S0078,Statistics,84.0
+S0079,Computer Science,85.8
+S0080,Applied Mathematics,84.2
+S0081,Data Science,88.3
+S0082,Data Science,75.3
+S0083,Computer Science,73.7
+S0084,Applied Mathematics,79.0
+S0085,Data Science,87.5
+S0086,Data Science,90.6
+S0087,Computer Science,94.4
+S0088,Computer Science,82.5
+S0089,Computer Science,81.5
+S0090,Data Science,81.5
+S0091,Data Science,87.0
+S0092,Statistics,79.3
+S0093,Computer Science,83.6
+S0094,Statistics,75.6
+S0095,Applied Mathematics,74.3
+S0096,Applied Mathematics,80.1
+S0097,Computer Science,76.8
+S0098,Statistics,87.7
+S0099,Computer Science,77.1
+S0100,Computer Science,87.0
+S0101,Computer Science,85.9
+S0102,Computer Science,84.8
+S0103,Statistics,86.8
+S0104,Data Science,75.3
+S0105,Data Science,85.8
+S0106,Applied Mathematics,76.6
+S0107,Data Science,79.6
+S0108,Applied Mathematics,77.7
+S0109,Statistics,86.1
+S0110,Data Science,79.7
+S0111,Applied Mathematics,82.3
+S0112,Statistics,86.5
+S0113,Data Science,85.6
+S0114,Applied Mathematics,80.4
+S0115,Computer Science,86.4
+S0116,Applied Mathematics,82.0
+S0117,Data Science,87.5
+S0118,Data Science,93.3
+S0119,Data Science,78.9
+S0120,Statistics,80.6
+S0121,Data Science,83.6
+S0122,Statistics,89.6
+S0123,Computer Science,82.0
+S0124,Applied Mathematics,78.2
+S0125,Computer Science,90.3
+S0126,Computer Science,85.3
+S0127,Statistics,83.9
+S0128,Computer Science,76.9
+S0129,Applied Mathematics,86.3
+S0130,Data Science,86.3
+S0131,Applied Mathematics,90.6
+S0132,Data Science,90.7
+S0133,Applied Mathematics,79.3
+S0134,Data Science,86.7
+S0135,Data Science,88.4
+S0136,Computer Science,78.2
+S0137,Computer Science,74.4
+S0138,Applied Mathematics,83.2
+S0139,Statistics,82.8
+S0140,Computer Science,73.4
+S0141,Applied Mathematics,78.7
+S0142,Data Science,92.1
+S0143,Applied Mathematics,82.0
+S0144,Data Science,85.6
+S0145,Data Science,85.8
+S0146,Computer Science,77.6
+S0147,Applied Mathematics,81.1
+S0148,Data Science,91.3
+S0149,Data Science,77.8
+S0150,Applied Mathematics,79.0
+S0151,Computer Science,76.6
+S0152,Applied Mathematics,76.1
+S0153,Computer Science,82.3
+S0154,Data Science,80.7
+S0155,Applied Mathematics,82.1
+S0156,Applied Mathematics,80.6
+S0157,Computer Science,79.0
+S0158,Applied Mathematics,85.6
+S0159,Data Science,83.4
+S0160,Data Science,81.3
+S0161,Data Science,88.7
+S0162,Data Science,87.3
+S0163,Computer Science,77.7
+S0164,Computer Science,99.9
+S0165,Computer Science,77.9
+S0166,Computer Science,73.0
+S0167,Statistics,87.3
+S0168,Computer Science,79.1
+S0169,Applied Mathematics,93.4
+S0170,Computer Science,87.3
+S0171,Statistics,86.1
+S0172,Computer Science,89.2
+S0173,Computer Science,88.8
+S0174,Data Science,77.0
+S0175,Computer Science,88.1
+S0176,Data Science,92.6
+S0177,Computer Science,77.8
+S0178,Computer Science,79.9
+S0179,Data Science,84.7
+S0180,Computer Science,86.3
+S0181,Data Science,85.9
+S0182,Applied Mathematics,81.7
+S0183,Data Science,77.7
+S0184,Statistics,89.2
+S0185,Data Science,88.3
+S0186,Computer Science,81.1
+S0187,Applied Mathematics,78.1
+S0188,Computer Science,80.1
+S0189,Data Science,88.6
+S0190,Data Science,83.1
+S0191,Data Science,85.9
+S0192,Statistics,84.2
+S0193,Computer Science,88.1
+S0194,Data Science,84.2
+S0195,Computer Science,78.5
+S0196,Data Science,88.9
+S0197,Computer Science,82.4
+S0198,Computer Science,81.6
+S0199,Computer Science,86.8
+S0200,Statistics,78.3
+S0201,Computer Science,98.6
+S0202,Data Science,86.5
+S0203,Data Science,77.5
+S0204,Computer Science,80.1
+S0205,Statistics,85.3
+S0206,Applied Mathematics,85.0
+S0207,Data Science,89.0
+S0208,Data Science,86.0
+S0209,Applied Mathematics,86.5
+S0210,Statistics,86.8
+S0211,Applied Mathematics,76.2
+S0212,Applied Mathematics,79.4
+S0213,Computer Science,82.8
+S0214,Applied Mathematics,92.7
+S0215,Data Science,83.0
+S0216,Computer Science,88.7
+S0217,Data Science,82.8
+S0218,Computer Science,84.7
+S0219,Computer Science,71.4
+S0220,Computer Science,90.7
+S0221,Statistics,83.2
+S0222,Data Science,78.7
+S0223,Statistics,85.9
+S0224,Applied Mathematics,82.1
+S0225,Data Science,83.4
+S0226,Statistics,83.8
+S0227,Data Science,85.0
+S0228,Data Science,78.7
+S0229,Data Science,83.1
+S0230,Data Science,79.5
+S0231,Data Science,80.3
+S0232,Applied Mathematics,75.2
+S0233,Computer Science,78.3
+S0234,Applied Mathematics,87.9
+S0235,Data Science,83.7
+S0236,Data Science,81.2
+S0237,Statistics,80.3
+S0238,Computer Science,73.7
+S0239,Computer Science,86.0
+S0240,Computer Science,91.9
+S0241,Statistics,90.4
+S0242,Data Science,84.4
+S0243,Computer Science,82.9
+S0244,Data Science,96.0
+S0245,Data Science,82.1
+S0246,Data Science,82.6
+S0247,Data Science,89.1
+S0248,Computer Science,77.2
+S0249,Data Science,82.8
+S0250,Data Science,87.6
+S0251,Data Science,84.6
+S0252,Statistics,85.2
+S0253,Data Science,83.3
+S0254,Data Science,88.2
+S0255,Applied Mathematics,78.7
+S0256,Applied Mathematics,84.6
+S0257,Data Science,79.5
+S0258,Data Science,83.6
+S0259,Data Science,80.4
+S0260,Data Science,91.0
+S0261,Applied Mathematics,88.4
+S0262,Statistics,77.5
+S0263,Statistics,81.4
+S0264,Data Science,82.3
+S0265,Data Science,89.6
+S0266,Applied Mathematics,89.2
+S0267,Applied Mathematics,84.0
+S0268,Data Science,86.6
+S0269,Computer Science,95.8
+S0270,Data Science,82.5
+S0271,Computer Science,80.9
+S0272,Data Science,83.6
+S0273,Computer Science,87.7
+S0274,Data Science,79.5
+S0275,Computer Science,82.7
+S0276,Data Science,71.2
+S0277,Data Science,90.3
+S0278,Applied Mathematics,83.0
+S0279,Data Science,80.6
+S0280,Data Science,78.6
+S0281,Statistics,86.6
+S0282,Computer Science,92.3
+S0283,Applied Mathematics,82.6
+S0284,Applied Mathematics,83.1
+S0285,Applied Mathematics,86.1
+S0286,Data Science,92.1
+S0287,Applied Mathematics,79.2
+S0288,Applied Mathematics,88.6
+S0289,Computer Science,74.6
+S0290,Computer Science,83.4
+S0291,Data Science,79.8
+S0292,Computer Science,81.8
+S0293,Applied Mathematics,94.2
+S0294,Computer Science,87.5
+S0295,Applied Mathematics,83.3
+S0296,Data Science,81.7
+S0297,Statistics,90.2
+S0298,Data Science,81.6
+S0299,Data Science,81.2
+S0300,Data Science,87.8
